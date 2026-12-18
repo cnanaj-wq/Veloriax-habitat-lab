@@ -1,0 +1,7 @@
+[
+  {"name": "mouvement_fonds_id", "type": "STRING"},
+  {"name": "mandat_id", "type": "STRING"},
+  {"name": "date_mouvement", "type": "STRING"},
+  {"name": "type_mouvement", "type": "STRING"},
+  {"name": "montant_signe_centimes", "type": "STRING"}
+]

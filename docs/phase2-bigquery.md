@@ -1,6 +1,6 @@
 # Phase 2 — reproduire le KPI dans BigQuery
 
-**État : prêt à exécuter ; aucune ressource GCP n'a été créée depuis ce dépôt.** Le résultat attendu reste celui de la [phase 1](phase1-ca-comite.md). La cible de démonstration est une région unique pour le bucket et le dataset. `europe-west9` (Paris) est possible pour BigQuery et Cloud Storage, mais la région effective doit être confirmée avec le projet GCP.
+**État : exécuté sur un projet GCP de démonstration (région EU) ; les 25 tables sont chargées et les 13 contrôles sont conformes.** Le chargement complet passe par `scripts/bigquery_load_all.py`, décrit dans le [README](../README.md#démarrage-rapide) ; la procédure pilote ci-dessous reste valable. Le résultat attendu reste celui de la [phase 1](phase1-ca-comite.md). La cible de démonstration est une région unique pour le bucket et le dataset. `europe-west9` (Paris) est possible pour BigQuery et Cloud Storage, mais la région effective doit être confirmée avec le projet GCP.
 
 ## Périmètre minimal et responsabilités
 

@@ -1,0 +1,5 @@
+[
+  {"name": "produit_code", "type": "STRING"},
+  {"name": "libelle", "type": "STRING"},
+  {"name": "famille", "type": "STRING"}
+]

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Vidéo du projet Veloriax Habitat</title>
+<meta name="description" content="Présentation en vidéo (40 s) du lab Veloriax Habitat : de la question du comité au tableau de bord Looker Studio, en passant par BigQuery et les contrôles.">
+<link rel="icon" href="assets/veloriax-habitat-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .video { max-width: 1000px; margin: 0 auto; padding: var(--e-5) var(--e-4) var(--e-6); display: grid; gap: var(--e-5); grid-template-columns: minmax(0, 420px) 1fr; align-items: start; }
+  .video video { width: 100%; height: auto; aspect-ratio: 1080 / 1350; background: #000; border-radius: var(--rayon); box-shadow: var(--ombre); }
+  .video h2 { font-size: var(--t-xl); line-height: 1.2; margin-bottom: var(--e-2); }
+  .video p { max-width: 60ch; margin-bottom: var(--e-3); }
+  .video ul { margin: 0 0 var(--e-4) 1.1em; padding: 0; display: grid; gap: var(--e-1); }
+  .liens { display: flex; flex-wrap: wrap; gap: var(--e-2); }
+  .bouton {
+    display: inline-block; padding: 8px 14px; border: 1px solid var(--trait-fort); border-radius: var(--rayon-bouton);
+    background: var(--carte); color: var(--bleu); font-size: var(--t-s); font-weight: 500; text-decoration: none;
+    transition: border-color var(--duree) ease, background-color var(--duree) ease;
+  }
+  .bouton:hover { border-color: var(--bleu); background: var(--bleu-pale); }
+  @media (max-width: 800px) { .video { grid-template-columns: 1fr; } .video video { max-width: 420px; margin: 0 auto; } }
+</style>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="entete__haut">
+    <div class="marque">
+      <img src="assets/veloriax-habitat-mark.png" alt="" width="44" height="44">
+      <div>
+        <h1>Véloriax Habitat &amp; Assurance</h1>
+        <p>Le projet en vidéo · 40 secondes, sans voix off</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="contenu" class="video">
+  <video controls playsinline preload="metadata" poster="video/apercu.jpg">
+    <source src="video/veloriax-habitat-lab.mp4" type="video/mp4">
+    Votre navigateur ne lit pas cette vidéo. <a href="video/veloriax-habitat-lab.mp4">Téléchargez-la</a>.
+  </video>
+  <div>
+    <h2>129,93 M€ de chiffre d'affaires : peut-on le présenter au comité ?</h2>
+    <p>En 40 secondes, le projet de bout en bout : la question du comité, trois métiers réunis dans 25 tables,
+      leur chargement tel quel dans BigQuery, les contrôles de chaque total, puis le rapport Looker Studio.</p>
+    <ul>
+      <li>2 219 346 lignes de vente, de location et d'assurance, de 2023 à 2026.</li>
+      <li>13 contrôles sur 13 conformes : chaque total égal à la référence, au centime près.</li>
+      <li>Chiffre d'affaires 2026 stable par rapport à 2025 (-0,03 %), à 97,2 % issu de la location.</li>
+    </ul>
+    <div class="liens">
+      <a class="bouton" href="./">Ouvrir le dashboard interactif</a>
+      <a class="bouton" href="https://github.com/cnanaj-wq/Veloriax-habitat-lab">Voir le projet sur GitHub</a>
+    </div>
+  </div>
+</main>
+
+<footer class="pied">
+  <p>Vidéo sans voix off, textes en français. Veloriax Habitat est une société fictive : données synthétiques.</p>
+  <p>Cédric NANA, consultant Data Analytics.</p>
+</footer>
+</body>
+</html>

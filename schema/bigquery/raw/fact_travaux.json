@@ -1,0 +1,9 @@
+[
+  {"name": "travaux_id", "type": "STRING"},
+  {"name": "lot_id", "type": "STRING"},
+  {"name": "date_commande", "type": "STRING"},
+  {"name": "type_travaux", "type": "STRING"},
+  {"name": "budget_centimes", "type": "STRING"},
+  {"name": "realise_centimes", "type": "STRING"},
+  {"name": "statut", "type": "STRING"}
+]

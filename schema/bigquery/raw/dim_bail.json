@@ -1,0 +1,9 @@
+[
+  {"name": "bail_id", "type": "STRING"},
+  {"name": "lot_id", "type": "STRING"},
+  {"name": "date_debut", "type": "STRING"},
+  {"name": "date_fin", "type": "STRING"},
+  {"name": "surface_m2", "type": "STRING"},
+  {"name": "protection_impayes", "type": "STRING"},
+  {"name": "nature_bail", "type": "STRING"}
+]

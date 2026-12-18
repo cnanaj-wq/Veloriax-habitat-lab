@@ -1,0 +1,11 @@
+[
+  {"name": "cautionnement_id", "type": "STRING"},
+  {"name": "bail_id", "type": "STRING"},
+  {"name": "lot_id", "type": "STRING"},
+  {"name": "dispositif", "type": "STRING"},
+  {"name": "date_effet", "type": "STRING"},
+  {"name": "date_fin", "type": "STRING"},
+  {"name": "organisme", "type": "STRING"},
+  {"name": "profil_eligibilite_simule", "type": "STRING"},
+  {"name": "statut", "type": "STRING"}
+]

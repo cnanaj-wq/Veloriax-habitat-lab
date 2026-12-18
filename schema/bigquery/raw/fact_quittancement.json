@@ -1,0 +1,11 @@
+[
+  {"name": "quittance_id", "type": "STRING"},
+  {"name": "lot_id", "type": "STRING"},
+  {"name": "mois", "type": "STRING"},
+  {"name": "type_ligne", "type": "STRING"},
+  {"name": "montant_centimes", "type": "STRING"},
+  {"name": "franchise_centimes", "type": "STRING"},
+  {"name": "occupe", "type": "STRING"},
+  {"name": "source_lot", "type": "STRING"},
+  {"name": "release_id", "type": "STRING"}
+]

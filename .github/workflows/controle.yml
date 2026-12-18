@@ -1,0 +1,31 @@
+name: Contrôle automatique
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Scripts Python lisibles
+        run: python -m py_compile scripts/*.py src/*.py design/*.py
+      - name: Jeu de données (archive, empreintes, clés, périodes)
+        run: |
+          python scripts/unpack_dataset.py data
+          python scripts/validate_dataset.py data
+      - name: Dashboard web
+        run: |
+          node --check app.js
+          node -e "global.window={}; require('./data.js'); const d=window.VH; if (d.controles.some(c => !c[3]) || d.tables.length !== 25) process.exit(1); console.log('data.js : contrôles conformes, 25 tables')"

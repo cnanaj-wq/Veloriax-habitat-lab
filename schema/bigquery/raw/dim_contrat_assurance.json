@@ -1,0 +1,14 @@
+[
+  {"name": "contrat_id", "type": "STRING"},
+  {"name": "produit_code", "type": "STRING"},
+  {"name": "lot_id", "type": "STRING"},
+  {"name": "programme_id", "type": "STRING"},
+  {"name": "professionnel_id", "type": "STRING"},
+  {"name": "assureur_id", "type": "STRING"},
+  {"name": "date_effet", "type": "STRING"},
+  {"name": "date_echeance", "type": "STRING"},
+  {"name": "prime_annuelle_centimes", "type": "STRING"},
+  {"name": "systeme_source", "type": "STRING"},
+  {"name": "statut", "type": "STRING"},
+  {"name": "release_id", "type": "STRING"}
+]

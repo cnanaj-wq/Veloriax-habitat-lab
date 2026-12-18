@@ -1,0 +1,8 @@
+[
+  {"name": "encaissement_id", "type": "STRING"},
+  {"name": "lot_id", "type": "STRING"},
+  {"name": "mois", "type": "STRING"},
+  {"name": "montant_centimes", "type": "STRING"},
+  {"name": "statut", "type": "STRING"},
+  {"name": "release_id", "type": "STRING"}
+]

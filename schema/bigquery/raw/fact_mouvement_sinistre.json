@@ -1,0 +1,9 @@
+[
+  {"name": "mouvement_id", "type": "STRING"},
+  {"name": "sinistre_id", "type": "STRING"},
+  {"name": "date_mouvement", "type": "STRING"},
+  {"name": "type_mouvement", "type": "STRING"},
+  {"name": "paye_delta_centimes", "type": "STRING"},
+  {"name": "provision_delta_centimes", "type": "STRING"},
+  {"name": "recours_delta_centimes", "type": "STRING"}
+]

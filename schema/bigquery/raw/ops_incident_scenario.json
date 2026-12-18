@@ -1,0 +1,7 @@
+[
+  {"name": "scenario_id", "type": "STRING"},
+  {"name": "date_heure_paris", "type": "STRING"},
+  {"name": "objet", "type": "STRING"},
+  {"name": "type_panne", "type": "STRING"},
+  {"name": "action_attendue", "type": "STRING"}
+]

@@ -1,0 +1,13 @@
+[
+  {"name": "objectif_version_id", "type": "STRING"},
+  {"name": "programme_id", "type": "STRING"},
+  {"name": "kpi_code", "type": "STRING"},
+  {"name": "periode_debut", "type": "STRING"},
+  {"name": "periode_fin", "type": "STRING"},
+  {"name": "valeur_cible", "type": "STRING"},
+  {"name": "revision", "type": "STRING"},
+  {"name": "valide_du", "type": "STRING"},
+  {"name": "valide_au_exclu", "type": "STRING"},
+  {"name": "motif_revision", "type": "STRING"},
+  {"name": "auteur_role", "type": "STRING"}
+]

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Véloriax Habitat &amp; Assurance · reporting</title>
+<meta name="description" content="Version web interactive du rapport Looker Studio du lab Veloriax Habitat : ventes, chiffre d'affaires vs N-1, location, assurance et contrôles de fiabilité, calculés dans BigQuery sur des données synthétiques.">
+<link rel="icon" href="assets/veloriax-habitat-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="entete__haut">
+    <div class="marque">
+      <img src="assets/veloriax-habitat-mark.png" alt="" width="44" height="44">
+      <div>
+        <h1>Véloriax Habitat &amp; Assurance</h1>
+        <p>Ventes, chiffre d'affaires et fiabilité des chiffres · BigQuery et Looker Studio</p>
+      </div>
+    </div>
+    <p class="fraicheur" id="fraicheur" aria-live="polite"></p>
+  </div>
+  <nav class="onglets" role="tablist" aria-label="Pages du rapport">
+    <button role="tab" id="onglet-synthese" aria-controls="page-synthese" data-page="synthese">Synthèse</button>
+    <button role="tab" id="onglet-location" aria-controls="page-location" data-page="location">Location et assurance</button>
+    <button role="tab" id="onglet-fiabilite" aria-controls="page-fiabilite" data-page="fiabilite">Fiabilité des chiffres</button>
+  </nav>
+</header>
+<p class="bandeau-donnees">Veloriax Habitat est une société fictive : toutes les données de ce rapport sont synthétiques.</p>
+
+<div class="filtres" id="filtres">
+  <label class="filtre">Année
+    <select id="f-annee"></select>
+  </label>
+  <label class="filtre">Jusqu'à fin
+    <select id="f-mois"></select>
+  </label>
+  <p class="periode" id="periode"></p>
+  <div class="selection" id="selection" aria-live="polite" hidden>
+    <span>Régions :</span>
+    <span id="liste-selection"></span>
+    <button class="lien" id="tout-effacer" type="button">Tout effacer</button>
+  </div>
+</div>
+
+<main id="contenu">
+  <noscript><p class="info">Ce rapport a besoin de JavaScript pour afficher les chiffres et les graphiques.</p></noscript>
+
+  <!-- 1. Synthèse -->
+  <section class="page" id="page-synthese" role="tabpanel" aria-labelledby="onglet-synthese" tabindex="-1">
+    <div class="kpis" id="kpis-synthese"></div>
+    <p class="info" id="bandeau-ca"></p>
+    <div class="grille-2">
+      <article class="carte">
+        <h3>Évolution mensuelle des ventes nettes</h3>
+        <p class="sous-titre">Réservations moins annulations, 2023 à 2026 · la zone bleue marque la période choisie</p>
+        <div class="graphe" id="g-ventes"></div>
+      </article>
+      <article class="carte">
+        <h3>Chiffre d'affaires mensuel vs N-1</h3>
+        <p class="sous-titre" id="st-ca-mois"></p>
+        <div class="graphe" id="g-ca-mois"></div>
+      </article>
+      <article class="carte">
+        <h3>Chiffre d'affaires par région</h3>
+        <p class="sous-titre">Cliquez sur une région pour filtrer tout le rapport</p>
+        <div class="graphe" id="g-ca-region"></div>
+      </article>
+      <article class="carte">
+        <h3>Répartition du chiffre d'affaires par activité</h3>
+        <p class="sous-titre">Location : loyers, charges et taxes quittancés · Assurance : primes acquises</p>
+        <div class="graphe" id="g-ca-activite"></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 2. Location et assurance -->
+  <section class="page" id="page-location" role="tabpanel" aria-labelledby="onglet-location" tabindex="-1" hidden>
+    <div>
+      <h2>Les loyers rentrent-ils, et l'assurance est-elle rentable ?</h2>
+      <p class="sous-titre">Taux d'occupation et d'encaissement des lots loués, rapport sinistres / primes des produits d'assurance</p>
+    </div>
+    <div class="kpis" id="kpis-location"></div>
+    <div class="grille-2">
+      <article class="carte">
+        <h3>Taux d'encaissement par région</h3>
+        <p class="sous-titre" id="st-encaissement"></p>
+        <div class="graphe" id="g-encaissement"></div>
+      </article>
+      <article class="carte">
+        <h3>Rapport sinistres / primes par produit</h3>
+        <p class="sous-titre" id="st-sp"></p>
+        <div class="graphe" id="g-sp"></div>
+        <p class="note">Les primes et les sinistres sont rapprochés par produit et par trimestre, jamais par garantie avant agrégation.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. Fiabilité des chiffres -->
+  <section class="page" id="page-fiabilite" role="tabpanel" aria-labelledby="onglet-fiabilite" tabindex="-1" hidden>
+    <div>
+      <h2>Peut-on présenter ces chiffres au comité ?</h2>
+      <p class="sous-titre">Fraîcheur du chargement, réconciliation des vues BigQuery avec la référence locale, volumes chargés · cette page ne dépend pas des filtres</p>
+    </div>
+    <div class="kpis" id="kpis-fiabilite"></div>
+    <p class="info" id="bandeau-fraicheur"></p>
+    <div class="grille-2">
+      <article class="carte">
+        <h3>Réconciliation BigQuery / référence locale</h3>
+        <p class="sous-titre">Chaque vue de reporting est recalculée et comparée au résultat Python attendu, à 0,005 € près</p>
+        <div class="defilement-tableau"><table class="tableau" id="t-controles"></table></div>
+      </article>
+      <article class="carte">
+        <h3>Règle de publication</h3>
+        <p class="sous-titre">Un chargement réussi mais faux ne doit jamais atteindre le comité</p>
+        <ol class="etapes">
+          <li>Les 25 fichiers CSV sont chargés tels quels, en texte, dans <span class="code">veloriax_raw</span>.</li>
+          <li>Les vues <span class="code">veloriax_mart</span> typent, relient et calculent les indicateurs.</li>
+          <li>Le contrôle compare chaque total à la référence ; un seul écart bloque la publication.</li>
+          <li>Le rapport affiche la date du dernier chargement : la pastille passe au rouge après 24 heures.</li>
+          <li>En cas d'échec, la dernière version certifiée reste affichée, avec sa date.</li>
+        </ol>
+        <h3 class="note">Volumes chargés par table</h3>
+        <div class="defilement-tableau"><table class="tableau" id="t-tables"></table></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <p>Version web interactive, reproduite à partir des vues BigQuery qui alimentent le rapport Looker Studio du lab : mêmes calculs, mêmes chiffres.</p>
+  <p id="pied-source"></p>
+  <p>Cédric NANA, consultant Data Analytics · <a href="https://github.com/cnanaj-wq/Veloriax-habitat-lab">projet sur GitHub</a> · <a href="video.html">le projet en vidéo</a></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

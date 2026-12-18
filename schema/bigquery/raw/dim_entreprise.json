@@ -1,0 +1,6 @@
+[
+  {"name": "entreprise_id", "type": "STRING"},
+  {"name": "nom", "type": "STRING"},
+  {"name": "type_entreprise", "type": "STRING"},
+  {"name": "fictive", "type": "STRING"}
+]

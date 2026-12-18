@@ -1,0 +1,5 @@
+[
+  {"name": "professionnel_id", "type": "STRING"},
+  {"name": "region_code", "type": "STRING"},
+  {"name": "activite_principale", "type": "STRING"}
+]

@@ -1,0 +1,9 @@
+[
+  {"name": "mandat_id", "type": "STRING"},
+  {"name": "professionnel_id", "type": "STRING"},
+  {"name": "programme_id", "type": "STRING"},
+  {"name": "activite", "type": "STRING"},
+  {"name": "date_debut", "type": "STRING"},
+  {"name": "date_fin", "type": "STRING"},
+  {"name": "statut", "type": "STRING"}
+]

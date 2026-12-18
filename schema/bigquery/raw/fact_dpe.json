@@ -1,0 +1,9 @@
+[
+  {"name": "diagnostic_id", "type": "STRING"},
+  {"name": "lot_id", "type": "STRING"},
+  {"name": "date_diagnostic", "type": "STRING"},
+  {"name": "classe_energie", "type": "STRING"},
+  {"name": "conso_kwh_m2_an", "type": "STRING"},
+  {"name": "ges_kgco2_m2_an", "type": "STRING"},
+  {"name": "origine", "type": "STRING"}
+]

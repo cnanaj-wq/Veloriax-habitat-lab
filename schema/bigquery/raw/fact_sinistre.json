@@ -1,0 +1,10 @@
+[
+  {"name": "sinistre_id", "type": "STRING"},
+  {"name": "contrat_id", "type": "STRING"},
+  {"name": "lot_id", "type": "STRING"},
+  {"name": "garantie_code", "type": "STRING"},
+  {"name": "date_survenance", "type": "STRING"},
+  {"name": "date_declaration", "type": "STRING"},
+  {"name": "cout_estime_centimes", "type": "STRING"},
+  {"name": "produit_code", "type": "STRING"}
+]

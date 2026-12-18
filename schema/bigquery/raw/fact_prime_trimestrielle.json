@@ -1,0 +1,9 @@
+[
+  {"name": "prime_ligne_id", "type": "STRING"},
+  {"name": "contrat_id", "type": "STRING"},
+  {"name": "trimestre_debut", "type": "STRING"},
+  {"name": "prime_emise_centimes", "type": "STRING"},
+  {"name": "prime_acquise_centimes", "type": "STRING"},
+  {"name": "statut", "type": "STRING"},
+  {"name": "release_id", "type": "STRING"}
+]

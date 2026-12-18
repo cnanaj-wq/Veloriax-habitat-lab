@@ -1,0 +1,10 @@
+[
+  {"name": "garantie_financiere_id", "type": "STRING"},
+  {"name": "professionnel_id", "type": "STRING"},
+  {"name": "garant_id", "type": "STRING"},
+  {"name": "date_effet", "type": "STRING"},
+  {"name": "date_fin", "type": "STRING"},
+  {"name": "plafond_centimes", "type": "STRING"},
+  {"name": "regime", "type": "STRING"},
+  {"name": "nature", "type": "STRING"}
+]

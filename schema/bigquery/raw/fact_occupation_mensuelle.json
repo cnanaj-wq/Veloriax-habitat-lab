@@ -1,0 +1,8 @@
+[
+  {"name": "occupation_id", "type": "STRING"},
+  {"name": "lot_id", "type": "STRING"},
+  {"name": "mois", "type": "STRING"},
+  {"name": "bail_id", "type": "STRING"},
+  {"name": "statut_occupation", "type": "STRING"},
+  {"name": "surface_m2", "type": "STRING"}
+]

@@ -1,0 +1,16 @@
+{
+  "v_ventes_lignes": 60000,
+  "ventes_nettes_ytd_2026_09_27_eur": 3555346262.84,
+  "v_location_lignes": 288000,
+  "lots_mois_occupes": 247440,
+  "taux_occupation": 0.859167,
+  "quittance_ttc_eur": 499020810.55,
+  "encaisse_eur": 491610458.69,
+  "taux_encaissement": 0.98515,
+  "v_primes_lignes": 258912,
+  "primes_acquises_eur": 15340970.8,
+  "chiffre_affaires_ttc_eur": 514361781.35,
+  "v_sinistres_lignes": 707,
+  "charge_sinistres_eur": 2055921.04,
+  "sp_global": 0.134015
+}

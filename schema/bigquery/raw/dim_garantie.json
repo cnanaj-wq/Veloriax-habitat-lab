@@ -1,0 +1,4 @@
+[
+  {"name": "garantie_code", "type": "STRING"},
+  {"name": "famille_sinistre", "type": "STRING"}
+]

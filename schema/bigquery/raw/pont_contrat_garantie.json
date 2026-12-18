@@ -1,0 +1,8 @@
+[
+  {"name": "contrat_id", "type": "STRING"},
+  {"name": "garantie_code", "type": "STRING"},
+  {"name": "couvert_du", "type": "STRING"},
+  {"name": "couvert_au", "type": "STRING"},
+  {"name": "plafond_centimes", "type": "STRING"},
+  {"name": "franchise_centimes", "type": "STRING"}
+]
