@@ -2,6 +2,7 @@
 
 <a href="README.md"><img src="img/langue-fr-actif.svg" alt="FR · Français (langue affichée)" height="36"></a>&nbsp;<a href="README.en.md"><img src="img/langue-us.svg" alt="US · English" height="36"></a>
 
+![Licence MIT](https://img.shields.io/badge/licence-MIT-1967d2)
 ![Données synthétiques](https://img.shields.io/badge/donn%C3%A9es-synth%C3%A9tiques-1967d2)
 ![BigQuery](https://img.shields.io/badge/BigQuery-9%20vues%20de%20calcul-4285F4?logo=googlebigquery&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-rapport%20du%20comit%C3%A9-4285F4?logo=looker&logoColor=white)
@@ -224,13 +225,12 @@ apps/  prompts/                          prototype Ops Navigator et prompts asso
 ## Source des données
 
 Données synthétiques produites par les générateurs Python du dépôt (`src/`), déterministes, de janvier 2023 à
-décembre 2026. Aucune donnée d'un client, d'un promoteur ou d'un assureur réel n'a été reprise. Conditions de
-partage proposées : [LICENSE-PROPOSAL.md](LICENSE-PROPOSAL.md).
+décembre 2026. Aucune donnée d'un client, d'un promoteur ou d'un assureur réel n'a été reprise. Elles sont
+placées dans le domaine public (CC0 1.0, voir [LICENSE-DATA.md](LICENSE-DATA.md)).
 
 ## Licence
 
-Pas encore de licence attribuée : les conditions proposées (MIT pour le code, CC0 pour les données synthétiques)
-sont décrites dans [LICENSE-PROPOSAL.md](LICENSE-PROPOSAL.md) et attendent la validation du titulaire.
+Code et documentation : licence [MIT](LICENSE). Données synthétiques : [CC0 1.0](LICENSE-DATA.md).
 [Contribuer](CONTRIBUTING.md) · [Sécurité](SECURITY.md) · [Journal des changements](CHANGELOG.md)
 
 ## Auteur

@@ -2,6 +2,7 @@
 
 <a href="README.md"><img src="img/langue-fr.svg" alt="FR · Français" height="36"></a>&nbsp;<a href="README.en.md"><img src="img/langue-us-actif.svg" alt="US · English (current language)" height="36"></a>
 
+![MIT license](https://img.shields.io/badge/license-MIT-1967d2)
 ![Synthetic data](https://img.shields.io/badge/data-synthetic-1967d2)
 ![BigQuery](https://img.shields.io/badge/BigQuery-9%20reporting%20views-4285F4?logo=googlebigquery&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-board%20report-4285F4?logo=looker&logoColor=white)
@@ -214,13 +215,12 @@ apps/  prompts/                          Ops Navigator prototype and prompts
 ## Data source
 
 Synthetic data produced by the repository's deterministic Python generators (`src/`), January 2023 to
-December 2026. No data from a real client, developer or insurer was used. Proposed sharing terms:
-[LICENSE-PROPOSAL.md](LICENSE-PROPOSAL.md).
+December 2026. No data from a real client, developer or insurer was used. They are dedicated
+to the public domain (CC0 1.0, see [LICENSE-DATA.md](LICENSE-DATA.md)).
 
 ## License
 
-No license granted yet: the proposed terms (MIT for code, CC0 for synthetic data) are described in
-[LICENSE-PROPOSAL.md](LICENSE-PROPOSAL.md) and await the owner's approval.
+Code and documentation: [MIT](LICENSE) license. Synthetic data: [CC0 1.0](LICENSE-DATA.md).
 [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
 
 ## Author
